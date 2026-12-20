@@ -19,7 +19,9 @@ Pick a color to explore the gallery. In **Studio**, soften the details or dim th
 | **macOS 13 or later** · Apple silicon and Intel | Open the **.dmg** and drag Wallpanes to Applications. |
 | **Windows x64** | Run **setup.exe** and follow the installer. |
 
-Sign in with Google to load full-resolution artwork. Previews travel with the app. Originals download when you apply, save, or rotate a wallpaper, and stay in your local cache for next time.
+Sign in with Google to explore 464 desktop wallpapers. Look for **Desktop exclusive** on 59 pieces from *Loupe*, *Night Walks*, and *Refractions*. Refreshed artwork arrives automatically while you’re signed in.
+
+The app includes lightweight previews. Originals download when you apply, save, or rotate a wallpaper, and stay in your local cache for next time.
 
 Wallpanes checks for updates when it opens. Visit **Settings → Software updates** to see what’s new and choose when to restart.
 
